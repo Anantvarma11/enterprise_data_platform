@@ -1,0 +1,13 @@
+region,product,date,sales,cost
+North,Widget A,2024-01-01,100,50
+North,Widget B,2024-01-01,150,60
+South,Widget A,2024-01-01,200,80
+South,Widget B,2024-01-01,120,40
+North,Widget A,2024-01-02,110,55
+North,Widget B,2024-01-02,160,65
+South,Widget A,2024-01-02,210,85
+South,Widget B,2024-01-02,130,45
+East,Widget A,2024-01-03,300,120
+East,Widget C,2024-01-03,400,200
+West,Widget A,2024-01-04,150,60
+West,Widget B,2024-01-04,180,70
